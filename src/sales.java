@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class sales2 {
+public class sales {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
